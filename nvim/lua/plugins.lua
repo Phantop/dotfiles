@@ -18,5 +18,5 @@ require('aerial').setup()
 require('gitsigns').setup()
 require('guess-indent').setup()
 require('ibl').setup()
-require('nvim-treesitter.configs').setup{highlight = {enable = true}}
+require('nvim-treesitter').setup{highlight = {enable = true}}
 require('smartyank').setup()
